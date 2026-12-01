@@ -82,6 +82,8 @@ references:
     location: "Munich Security Conference, 2016"
 
 talks:
+  - title: "Investigating using open sources, guest training session"
+    location: "JournalismAI Skills, LSE, 2026 – <a href='/talks/journalismai-2026-osint.pdf'>slides (PDF)</a>"
   - title: "Closing Keynote chair, Web Archiving for Accountability"
     location: "IIPC Web Archiving Conference, Brussels, 2026"
   - title: "Bridging Journalism and Justice, co-organised closed-door side event"
