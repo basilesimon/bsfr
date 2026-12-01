@@ -1,4 +1,93 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Blogs on 👋 hi, I’m basile</title><link>https://basilesimon.fr/blog?campaign=rss</link><author>Basile Simon</author><description>Recent content in Blogs on 👋 hi, I’m basile</description><generator>Hugo</generator><language>en-gb</language><copyright>Copyright 2026 Basile Simon. Licensed under CC BY 4.0.</copyright><lastBuildDate>Mon, 18 May 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://basilesimon.fr/blog/index.xml" rel="self" type="application/rss+xml"/><item><title>Chairing the Closing Keynote at IIPC 2026</title><link>https://basilesimon.fr/blog/iipc-2026-closing-keynote?campaign=rss</link><pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate><author>Basile Simon</author><dc:creator>Basile Simon</dc:creator><guid>https://basilesimon.fr/blog/iipc-2026-closing-keynote/</guid><description>&lt;p>I had the privilege of chairing &lt;a href="https://netpreserve.org/ga2026/keynotes/">the closing keynote&lt;/a> of the 2026 &lt;a href="https://netpreserve.org/">IIPC Web Archiving Conference&lt;/a> in Brussels, hosted at the grand &lt;a href="https://www.kbr.be/en/">KBR (Royal Library of Belgium)&lt;/a>.&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Blogs on 👋 hi, I’m basile</title><link>https://basilesimon.fr/blog?campaign=rss</link><author>Basile Simon</author><description>Recent content in Blogs on 👋 hi, I’m basile</description><generator>Hugo</generator><language>en-gb</language><copyright>Copyright 2026 Basile Simon. Licensed under CC BY 4.0.</copyright><lastBuildDate>Tue, 10 Nov 2026 12:00:00 +0000</lastBuildDate><atom:link href="https://basilesimon.fr/blog/index.xml" rel="self" type="application/rss+xml"/><item><title>Investigating using open sources: a JournalismAI Skills session at the LSE</title><link>https://basilesimon.fr/blog/journalismai-2026-investigating-open-sources?campaign=rss</link><pubDate>Tue, 10 Nov 2026 12:00:00 +0000</pubDate><author>Basile Simon</author><dc:creator>Basile Simon</dc:creator><guid>https://basilesimon.fr/blog/journalismai-2026-investigating-open-sources/</guid><description>&lt;p>I gave a guest session for &lt;a href="https://www.journalismai.info/">JournalismAI Skills&lt;/a>, the &lt;a href="https://www.lse.ac.uk/media-and-communications/polis/JournalismAI">LSE Polis&lt;/a> programme, on investigating using open sources. Thank you very much Jenny Romano and Pedro Henriques from &lt;a href="https://www.linkedin.com/company/thenewsroom/">The Newsroom&lt;/a> for facilitating!&lt;/p>
+&lt;p>The slides are &lt;a href="https://basilesimon.fr/talks/journalismai-2026-osint.pdf">here (PDF)&lt;/a>.&lt;/p>
+&lt;h4 id="the-landscape-of-investigations">The landscape of investigations&lt;/h4>
+&lt;ul>
+&lt;li>&lt;a href="https://humanrights.berkeley.edu/publications/digital-witness-using-open-source-information-for-human-rights-investigation-documentation-and-accountability/">&lt;em>Digital Witness&lt;/em>&lt;/a>, Dubberley, Koenig, Murray (Oxford University Press)&lt;/li>
+&lt;li>&lt;a href="https://humanrights.berkeley.edu/programs-projects/tech-human-rights-program/berkeley-protocol-digital-open-source-investigations">The Berkeley Protocol on Digital Open Source Investigations&lt;/a>, Berkeley HRC &amp;amp; UN OHCHR&lt;/li>
+&lt;li>Case study: &lt;a href="https://starling.stanford.edu/case-studies/submission-icc-schools-kharkiv-evidence-case-study/">attacks on schools in Kharkiv, submitted to the ICC&lt;/a>, Starling Lab and &lt;a href="https://halasystems.com/">Hala Systems&lt;/a>, 2022 (&lt;a href="https://digitalevidencetoolkit.substack.com/p/the-first-submission-to-its-kind">Digital Evidence Toolkit write-up&lt;/a>)&lt;/li>
+&lt;li>OSINT before AI: &lt;a href="https://www.bellingcat.com/news/uk-and-europe/2014/11/08/origin-of-the-separatists-buk-a-bellingcat-investigation/">Origin of the Separatists&amp;rsquo; Buk&lt;/a>, Bellingcat&lt;/li>
+&lt;/ul>
+&lt;h4 id="preserving-the-web">Preserving the web&lt;/h4>
+&lt;ul>
+&lt;li>&lt;a href="https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/">When Online Content Disappears&lt;/a>, Pew Research Center&lt;/li>
+&lt;li>&lt;a href="https://web.archive.org/save">Wayback Machine: Save Page Now&lt;/a>&lt;/li>
+&lt;li>Your own archive: &lt;a href="https://hunch.ly/">Hunchly&lt;/a>, &lt;a href="https://webrecorder.net/">Webrecorder&lt;/a>, &lt;a href="https://archivebox.io/">ArchiveBox&lt;/a>, &lt;a href="https://www.evidx.de/">evidx&lt;/a>&lt;/li>
+&lt;li>Case study: &lt;a href="https://www.atlanticcouncil.org/in-depth-research-reports/report/narrative-warfare/">Narrative Warfare&lt;/a>, DFRLab (&lt;a href="https://www.atlanticcouncil.org/wp-content/uploads/2023/02/Narrative-Warfare-Final.pdf">PDF&lt;/a>)&lt;/li>
+&lt;li>Case study: &lt;a href="https://russia-eu-cars.airwars.org/">Sanctions, Scams &amp;amp; Deepfakes: The digital hunt for the Russians smuggling EU cars&lt;/a>, Airwars, with &lt;a href="https://raindrop.io/">Raindrop&lt;/a> and &lt;a href="https://webrecorder.net/browsertrix/">Browsertrix&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;h4 id="cryptography-and-provenance">Cryptography and provenance&lt;/h4>
+&lt;ul>
+&lt;li>Case study: &lt;a href="https://investigation.rollingstone.com/dj-photo-war-crimes-bosnia/">The DJ and the War Crimes&lt;/a>, Rolling Stone, and &lt;a href="https://starling.stanford.edu/case-studies/the-first-cryptographic-archive-war-crimes-investigation/">how Starling Lab built its archive&lt;/a>&lt;/li>
+&lt;li>Capture apps: &lt;a href="https://proofmode.org/">ProofMode&lt;/a>, &lt;a href="https://open-archive.org/save">Save by OpenArchive&lt;/a>&lt;/li>
+&lt;li>Platforms adopting Content Credentials: &lt;a href="https://blog.google/security/pixel-android-trusted-images-c2pa-content-credentials/">Google Pixel and Google Photos&lt;/a>, &lt;a href="https://www.linkedin.com/help/linkedin/answer/a6282984">LinkedIn&lt;/a>&lt;/li>
+&lt;li>Checking them yourself: an &lt;a href="https://investigation.rollingstone.com/original-assets/P205.jpg">original, signed asset&lt;/a> and the &lt;a href="https://verify.contentauthenticity.org/">Content Credentials verify tool&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://gitlab.com/guardianproject/proofmode/claude-c2pa-skill">Claude C2PA skill, Guardian Project&lt;/a> (&lt;a href="https://docs.google.com/document/d/1UYO_DOL2VdbotUiVLUoVPj9Gsc5HguclLoQlUiGbBAA/edit?tab=t.0#heading=h.fdquonxytqwp">doc&lt;/a>)&lt;/li>
+&lt;li>&lt;a href="https://www.evidx.de/news/beyond-screenshots">Beyond screenshots, evidx&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://dispatch.starlinglab.org/p/authenticated-web-archives-wacz-files">Authenticated web archives: WACZ files, Starling Lab&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;h4 id="geospatial-verification">Geospatial verification&lt;/h4>
+&lt;ul>
+&lt;li>&lt;a href="https://geotips.net/">GeoTips&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://www.bellingcat.com/resources/2026/10/22/can-llms-supercharge-geolocations-our-tests-show-big-improvements-but-humans-remain-key/">Can LLMs Supercharge Geolocations? Our Tests Show Big Improvements But Humans Remain Key&lt;/a>, Bellingcat&lt;/li>
+&lt;li>&lt;a href="https://www.findthatspot.io/">Find That Spot&lt;/a>&lt;/li>
+&lt;li>Synthetic satellite imagery, Financial Times: &lt;a href="https://www.ft.com/content/06b7545b-94a0-4a5d-9c21-0c7852771b41?syn-25a6b1a6=1">an AI-altered image of drone strike damage&lt;/a>, &lt;a href="https://www.ft.com/content/0badb6c5-bce2-4948-9d3b-164bdb55ecf4?syn-25a6b1a6=1">Google Earth AI tool pulled after spate of fake satellite images&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;h4 id="epilogue">Epilogue&lt;/h4>
+&lt;ul>
+&lt;li>&lt;a href="https://docs.google.com/file/d/1UqllA1iDTa26SyuO4k4-7yLpB3pA8VVL/preview">Spatial / 3D (video)&lt;/a>&lt;/li>
+&lt;li>&lt;a href="https://claude.ai/artifact/JBwp5HXVCcALBKRRRokiev">Storytelling&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;h4 id="resources">Resources&lt;/h4>
+&lt;ul>
+&lt;li>&lt;a href="https://www.storybasedinquiry.com/">Story-based inquiry&lt;/a>, Mark Lee Hunter, Centre for Investigative Journalism&lt;/li>
+&lt;li>&lt;a href="https://verificationhandbook.com/">The Verification Handbook&lt;/a>, Craig Silverman, European Journalism Centre&lt;/li>
+&lt;li>&lt;a href="https://thedartcenter.org/">Dart Center for Journalism &amp;amp; Trauma&lt;/a>; Koenig and Lampros, &lt;a href="https://www.graphicthebook.com/">&lt;em>Graphic: Trauma and Meaning in Our Online Lives&lt;/em>&lt;/a>&lt;/li>
+&lt;/ul></description><content:encoded><![CDATA[<p>I gave a guest session for <a href="https://www.journalismai.info/">JournalismAI Skills</a>, the <a href="https://www.lse.ac.uk/media-and-communications/polis/JournalismAI">LSE Polis</a> programme, on investigating using open sources. Thank you very much Jenny Romano and Pedro Henriques from <a href="https://www.linkedin.com/company/thenewsroom/">The Newsroom</a> for facilitating!</p>
+<p>The slides are <a href="/talks/journalismai-2026-osint.pdf">here (PDF)</a>.</p>
+<h4 id="the-landscape-of-investigations">The landscape of investigations</h4>
+<ul>
+<li><a href="https://humanrights.berkeley.edu/publications/digital-witness-using-open-source-information-for-human-rights-investigation-documentation-and-accountability/"><em>Digital Witness</em></a>, Dubberley, Koenig, Murray (Oxford University Press)</li>
+<li><a href="https://humanrights.berkeley.edu/programs-projects/tech-human-rights-program/berkeley-protocol-digital-open-source-investigations">The Berkeley Protocol on Digital Open Source Investigations</a>, Berkeley HRC &amp; UN OHCHR</li>
+<li>Case study: <a href="https://starling.stanford.edu/case-studies/submission-icc-schools-kharkiv-evidence-case-study/">attacks on schools in Kharkiv, submitted to the ICC</a>, Starling Lab and <a href="https://halasystems.com/">Hala Systems</a>, 2022 (<a href="https://digitalevidencetoolkit.substack.com/p/the-first-submission-to-its-kind">Digital Evidence Toolkit write-up</a>)</li>
+<li>OSINT before AI: <a href="https://www.bellingcat.com/news/uk-and-europe/2014/11/08/origin-of-the-separatists-buk-a-bellingcat-investigation/">Origin of the Separatists&rsquo; Buk</a>, Bellingcat</li>
+</ul>
+<h4 id="preserving-the-web">Preserving the web</h4>
+<ul>
+<li><a href="https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/">When Online Content Disappears</a>, Pew Research Center</li>
+<li><a href="https://web.archive.org/save">Wayback Machine: Save Page Now</a></li>
+<li>Your own archive: <a href="https://hunch.ly/">Hunchly</a>, <a href="https://webrecorder.net/">Webrecorder</a>, <a href="https://archivebox.io/">ArchiveBox</a>, <a href="https://www.evidx.de/">evidx</a></li>
+<li>Case study: <a href="https://www.atlanticcouncil.org/in-depth-research-reports/report/narrative-warfare/">Narrative Warfare</a>, DFRLab (<a href="https://www.atlanticcouncil.org/wp-content/uploads/2023/02/Narrative-Warfare-Final.pdf">PDF</a>)</li>
+<li>Case study: <a href="https://russia-eu-cars.airwars.org/">Sanctions, Scams &amp; Deepfakes: The digital hunt for the Russians smuggling EU cars</a>, Airwars, with <a href="https://raindrop.io/">Raindrop</a> and <a href="https://webrecorder.net/browsertrix/">Browsertrix</a></li>
+</ul>
+<h4 id="cryptography-and-provenance">Cryptography and provenance</h4>
+<ul>
+<li>Case study: <a href="https://investigation.rollingstone.com/dj-photo-war-crimes-bosnia/">The DJ and the War Crimes</a>, Rolling Stone, and <a href="https://starling.stanford.edu/case-studies/the-first-cryptographic-archive-war-crimes-investigation/">how Starling Lab built its archive</a></li>
+<li>Capture apps: <a href="https://proofmode.org/">ProofMode</a>, <a href="https://open-archive.org/save">Save by OpenArchive</a></li>
+<li>Platforms adopting Content Credentials: <a href="https://blog.google/security/pixel-android-trusted-images-c2pa-content-credentials/">Google Pixel and Google Photos</a>, <a href="https://www.linkedin.com/help/linkedin/answer/a6282984">LinkedIn</a></li>
+<li>Checking them yourself: an <a href="https://investigation.rollingstone.com/original-assets/P205.jpg">original, signed asset</a> and the <a href="https://verify.contentauthenticity.org/">Content Credentials verify tool</a></li>
+<li><a href="https://gitlab.com/guardianproject/proofmode/claude-c2pa-skill">Claude C2PA skill, Guardian Project</a> (<a href="https://docs.google.com/document/d/1UYO_DOL2VdbotUiVLUoVPj9Gsc5HguclLoQlUiGbBAA/edit?tab=t.0#heading=h.fdquonxytqwp">doc</a>)</li>
+<li><a href="https://www.evidx.de/news/beyond-screenshots">Beyond screenshots, evidx</a></li>
+<li><a href="https://dispatch.starlinglab.org/p/authenticated-web-archives-wacz-files">Authenticated web archives: WACZ files, Starling Lab</a></li>
+</ul>
+<h4 id="geospatial-verification">Geospatial verification</h4>
+<ul>
+<li><a href="https://geotips.net/">GeoTips</a></li>
+<li><a href="https://www.bellingcat.com/resources/2026/10/22/can-llms-supercharge-geolocations-our-tests-show-big-improvements-but-humans-remain-key/">Can LLMs Supercharge Geolocations? Our Tests Show Big Improvements But Humans Remain Key</a>, Bellingcat</li>
+<li><a href="https://www.findthatspot.io/">Find That Spot</a></li>
+<li>Synthetic satellite imagery, Financial Times: <a href="https://www.ft.com/content/06b7545b-94a0-4a5d-9c21-0c7852771b41?syn-25a6b1a6=1">an AI-altered image of drone strike damage</a>, <a href="https://www.ft.com/content/0badb6c5-bce2-4948-9d3b-164bdb55ecf4?syn-25a6b1a6=1">Google Earth AI tool pulled after spate of fake satellite images</a></li>
+</ul>
+<h4 id="epilogue">Epilogue</h4>
+<ul>
+<li><a href="https://docs.google.com/file/d/1UqllA1iDTa26SyuO4k4-7yLpB3pA8VVL/preview">Spatial / 3D (video)</a></li>
+<li><a href="https://claude.ai/artifact/JBwp5HXVCcALBKRRRokiev">Storytelling</a></li>
+</ul>
+<h4 id="resources">Resources</h4>
+<ul>
+<li><a href="https://www.storybasedinquiry.com/">Story-based inquiry</a>, Mark Lee Hunter, Centre for Investigative Journalism</li>
+<li><a href="https://verificationhandbook.com/">The Verification Handbook</a>, Craig Silverman, European Journalism Centre</li>
+<li><a href="https://thedartcenter.org/">Dart Center for Journalism &amp; Trauma</a>; Koenig and Lampros, <a href="https://www.graphicthebook.com/"><em>Graphic: Trauma and Meaning in Our Online Lives</em></a></li>
+</ul>
+<p><em>Thanks for keeping RSS alive!</em></p>]]></content:encoded><dc:description>Slides and links from a guest training session on open source investigations, web preservation, provenance, and geolocation for JournalismAI at the LSE.</dc:description><dc:date>2026-11-10T12:00:00Z</dc:date><dc:rights>CC BY 4.0</dc:rights></item><item><title>Chairing the Closing Keynote at IIPC 2026</title><link>https://basilesimon.fr/blog/iipc-2026-closing-keynote?campaign=rss</link><pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate><author>Basile Simon</author><dc:creator>Basile Simon</dc:creator><guid>https://basilesimon.fr/blog/iipc-2026-closing-keynote/</guid><description>&lt;p>I had the privilege of chairing &lt;a href="https://netpreserve.org/ga2026/keynotes/">the closing keynote&lt;/a> of the 2026 &lt;a href="https://netpreserve.org/">IIPC Web Archiving Conference&lt;/a> in Brussels, hosted at the grand &lt;a href="https://www.kbr.be/en/">KBR (Royal Library of Belgium)&lt;/a>.&lt;/p>
 &lt;p>The panel I convened brought a fresh angle to a community traditionally rooted in cultural heritage: using web archiving for open source investigations and accountability. It&amp;rsquo;s a perspective that doesn&amp;rsquo;t often share a stage with the librarians, curators, and archivists who form the backbone of IIPC — and that&amp;rsquo;s exactly what made the conversation valuable.&lt;/p></description><content:encoded><![CDATA[<p>I had the privilege of chairing <a href="https://netpreserve.org/ga2026/keynotes/">the closing keynote</a> of the 2026 <a href="https://netpreserve.org/">IIPC Web Archiving Conference</a> in Brussels, hosted at the grand <a href="https://www.kbr.be/en/">KBR (Royal Library of Belgium)</a>.</p>
 <p>The panel I convened brought a fresh angle to a community traditionally rooted in cultural heritage: using web archiving for open source investigations and accountability. It&rsquo;s a perspective that doesn&rsquo;t often share a stage with the librarians, curators, and archivists who form the backbone of IIPC — and that&rsquo;s exactly what made the conversation valuable.</p>
 <p>From the program:</p>
