@@ -17,7 +17,7 @@ In fact, courts assessing digital material care about three things. Can you esta
 What I find underappreciated is how many of these failures happen _before_ anything reaches a legal team. Missing timestamps, unrecorded file transfers, compression applied without logging – none of these look like problems at the time. They become problems when someone needs to reconstruct the history of a file months later and the record simply isn't there.
 
 #### The tool conversation
-OK, so we did talk about tools as well. There are genuinely good ones now: Capture applications that bake metadata in at the moment of documentation, archiving infrastructure to survive platform takedowns, emerging standards that carry provenance information with a file across its whole lifecycle, including [evidx.de](https://evidx.de), which I'm building with this in mind.
+OK, so we did talk about tools as well. There are genuinely good ones now: Capture applications that bake metadata in at the moment of documentation, archiving infrastructure to survive platform takedowns, emerging standards that carry provenance information with a file across its whole lifecycle, including [evidx.de](https://www.evidx.de/), which I'm building with this in mind.
 
 But from my perspective, the most interesting part of that conversation was where participants felt the gap most acutely: It wasn't lack of software, but rather the absence of simple, shared, consistent practice. Folks seemed to ask: what's an investigation plan people actually follow? Do we need for how files get named and stored?
 
