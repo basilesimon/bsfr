@@ -9,6 +9,17 @@ pieces:
       - WACZ
       - Founder
 
+  - title: Zeitwerk
+    client: Prototype Fund
+    copy: Timestamping without the blockchain, funded by the German Federal Ministry of Research, Technology and Space. Independent witnesses sign and publish every fingerprint, every hour, so a lost receipt can be rebuilt from the public record. Two witnesses are live, mirrored by the Guardian Project and Authentic Memory.
+    url: "https://zeitwerk.digitalevidencetoolkit.org"
+    img: "assets/zeitwerk-status-full.png"
+    blog: "https://digitalevidencetoolkit.org/news/zeitwerk-demo-day/"
+    tags:
+      - Python
+      - Cryptography
+      - Grant
+
   - title: The Digital Evidence Toolkit
     client: Prototype Fund
     copy: Public/private 50,000€ grant for the r&d of proof-of-concept techniques highlighting the uncertain legal framework of digital evidence admissibility and chain of custody.

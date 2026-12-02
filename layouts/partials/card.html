@@ -37,6 +37,12 @@
       flex-grow: 1;
     }
   }
+  /* three per row from here; a card wrapping alone keeps the same width */
+  @media (min-width: 1024px) {
+    .card {
+      max-width: calc(100% / 3 - 4rem);
+    }
+  }
 
   img {
     object-fit: cover;

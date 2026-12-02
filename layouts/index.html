@@ -25,7 +25,7 @@
             <img
               loading="lazy"
               src="{{ .img }}"
-              style="max-width: 200px; object-fit: contain; height: auto;{{ with .img_max_height }} max-height: {{ . }};{{ end }}"
+              style="max-width: 200px; object-fit: contain; object-position: left center; height: auto;{{ with .img_max_height }} max-height: {{ . }};{{ end }}"
             />
             {{ if .img_suffix }}<span style="font-style: italic; color: #6c6c6c;">{{ .img_suffix }}</span>{{ end }}
           </div>

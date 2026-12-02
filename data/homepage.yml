@@ -7,13 +7,12 @@ contact:
 
 now: "The freedom I draw from self-employment is really important to me. My varied interest and work strands don't make for a snappy soundbite over a family holiday meal, however. Ah well–can't please everybody. Here's a short summary of what I'm up to:"
 now_list:
-  - title: Zeitwerk
-    desc: "Open-source software research grant on timestamping, electronic signing, _sans_ cryptocurrencies."
-  - title: Airwars Codebook
+  - img: "assets/logo-evidx.svg"
+    img_max_height: "60px"
+    desc: "Founder, building an evidence and web archiving preservation product for investigative journalists and OSINT professionals, with publishing in mind."
+  - img: "assets/logo-airwars-wordmark.png"
+    img_suffix: "Codebook"
     desc: "Leading the development of a cross-civil society effort to codify and standardise documentation practices."
-  - img: "assets/dept-evidx.png"
-    img_max_height: "90px"
-    desc: "Founder, building an evidence and web archiving preservation product for investigative journalists and OSINT professionals, with publishing in mind.<br/> Publicly available Q2 2026."
   - img: "assets/logo-starling.png"
     desc: "Lead the Legal and Accountability lab. Focus on the evidentiary value of integrity and authenticity data e.g. C2PA. OSI verification, U.S. federal authentication rules. Preservation of at-risk collections of evidence."
   - img: "assets/logo-gw.png"
@@ -21,9 +20,13 @@ now_list:
     desc: "Subscription-based consultant technologist and sysadmin service with two clients, incl. Global Witness. Advise investigative reporting initiatives on workflow and technical, cloud-based resources. IAM policies, lambdas, information design, chasing whitespace chars in Ansible."
   - img: "assets/hypha-wordmark.png"
     desc: "Independent contractor to Hypha Worker Co-operative focusing on bringing opportunities from the field of provenance and authenticity metadata, incl. C2PA/VCs."
+  - img: "assets/logo-zeitwerk.png"
+    img_max_height: "48px"
+    title: Zeitwerk
+    desc: "Open-source software research grant on timestamping, electronic signing, _sans_ cryptocurrencies."
   - title: misc
     full_width: true
-    desc: "Advisory board at **Airwars** on technical and architectural matters; technical advisor to the **Hala Protocol on Audio**. Resident at the **Investigative Commons**. Advisory board at the **Visual Evidence Lab**, CU Boulder. <br />Freelance work with TBIJ, Correctiv, Tactical Tech, Dot•Studio, among others. <br /><b>Get in touch to discuss:</b> legal research & drafting, op-ed publishing, ghost writing, data visualisation commissioning."
+    desc: "Founding member of the **Human Rights Data Cooperative.** Advisory board at **Airwars** on technical and architectural matters; technical advisor to the **Hala Protocol on Audio**. Resident at the **Investigative Commons**. Advisory board at the **Visual Evidence Lab**, CU Boulder. <br />Freelance work with TBIJ, Correctiv, Tactical Tech, Dot•Studio, among others. <br /><b>Get in touch to discuss:</b> legal research & drafting, op-ed publishing, ghost writing, data visualisation commissioning."
 
 past_employment: "I have a decade's experience as a journalist in the UK, where I worked for large broadcasters, newspapers, and agencies:"
 past_employment_jobs:
@@ -82,6 +85,8 @@ references:
     location: "Munich Security Conference, 2016"
 
 talks:
+  - title: "Zeitwerk: timestamping without the blockchain, final presentation"
+    location: "Prototype Fund Demo Day, Berlin, 2026 – <a href='https://digitalevidencetoolkit.org/talks/zeitwerk-demo-day-2026.pdf'>slides (PDF)</a>"
   - title: "Investigating using open sources, guest training session"
     location: "JournalismAI Skills, LSE, 2026 – <a href='/talks/journalismai-2026-osint.pdf'>slides (PDF)</a>"
   - title: "Closing Keynote chair, Web Archiving for Accountability"
